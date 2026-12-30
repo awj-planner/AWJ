@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Courses</title>
+
+    <link rel="stylesheet" href="../css/style.css" />
+</head>
+
+<body>
+    <div id="toast"></div>
+    <!-- HEADER -->
+
+    <header class="header">
+        <div class="logo-area">
+            <img src="../imgs/AWJ_logo.png" alt="AWJ logo" width="100" id="siteLogo" />
+        </div>
+
+        <div class="header-right">
+            <!-- Notification -->
+
+            <a href="Reminders.html" id="notifLink" class="notif-wrapper">
+                <img src="../imgs/Notification.png" class="notif-icon" alt="notifications" />
+                <span class="notif-dot" id="notifDot"></span>
+            </a>
+
+            <!-- Theme Toggle -->
+
+            <button id="themeToggle" class="dark-mode-btn">
+                <img id="themeIcon" src="../imgs/Moon.png" alt="theme icon" />
+            </button>
+        </div>
+    </header>
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+        <div class="menu">
+            <a href="dashboard.html"> Dashboard </a>
+
+            <a href="courses.html"> Courses </a>
+
+            <a href="deadlines.html"> Deadlines </a>
+
+            <a href="availability.html"> Availability </a>
+
+            <a href="studyplan.html"> Study Plan </a>
+
+            <a href="progress.html"> Progress </a>
+        </div>
+
+        <a href="login.html" class="logout-link"> Logout </a>
+    </aside>
+
+    <!-- CONTENT -->
+
+    <main class="content">
+        <!-- PAGE TITLE -->
+
+        <div class="page-header">
+            <h1>Course Management</h1>
+
+            <p>Organize and manage your courses easily</p>
+        </div>
+
+        <!-- STATISTICS -->
+
+        <section>
+            <div class="card stat-card">
+                <h3>Total Courses</h3>
+                <p class="big-number" id="totalCourses">0</p>
+            </div>
+        </section>
+
+        <!-- ADD COURSE -->
+
+        <section class="card">
+            <h2><img src="../imgs/Add.png" class="section-icon" alt="add icon"> Add New Course</h2>
+
+            <div class="course-form">
+                <input type="text" id="courseCode" placeholder="Course Code" />
+
+                <input type="text" id="courseName" placeholder="Course Name" />
+
+                <select id="courseColor">
+                    <option value="#9b7edc">Purple</option>
+
+                    <option value="#ff8fab">Pink</option>
+
+                    <option value="#7ec8e3">Blue</option>
+
+                    <option value="#8bd3c7">Mint</option>
+                </select>
+                <div class="add-course-btn-wrapper"> <button id="addCourseBtn">Add Course</button> </div>
+
+            </div>
+        </section>
+
+        <!-- SEARCH -->
+
+        <section class="card">
+            <input type="text" id="searchInput" placeholder=" Search courses..." />
+        </section>
+
+        <!-- EMPTY STATE -->
+
+        <div id="emptyState" class="empty-state">
+            <img src="../imgs/books.png" class="empty-icon" alt="books">
+            <p>No courses added yet.</p>
+        </div>
+
+        <!-- COURSES CONTAINER -->
+
+        <section id="coursesContainer" class="courses-grid"></section>
+
+        <!-- EDIT MODAL -->
+
+        <div id="editModal" class="modal">
+            <div class="modal-content">
+                <span id="closeModal" class="close-modal"> ✕ </span>
+
+                <h2>Edit Course</h2>
+
+                <input type="text" id="editCourseCode" placeholder="Course Code" />
+
+                <input type="text" id="editCourseName" placeholder="Course Name" />
+
+                <button id="saveEditBtn">Save Changes</button>
+            </div>
+        </div>
+    </main>
+
+    <script src="../js/theme.js"></script>
+
+    <script src="../js/courses.js"></script>
+</body>
+
+</html>
